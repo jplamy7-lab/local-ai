@@ -1,0 +1,2 @@
+# local-ai
+ai local
